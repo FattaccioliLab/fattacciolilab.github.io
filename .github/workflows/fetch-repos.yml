@@ -1,4 +1,4 @@
-name: Fetch repos and members
+name: Fetch public repos
 
 on:
   schedule:
@@ -48,13 +48,13 @@ jobs:
                   page += 1
               return results
 
-          repos_raw = get(f"https://api.github.com/orgs/{org}/repos?type=all&sort=updated")
+          repos_raw = get(f"https://api.github.com/orgs/{org}/repos?type=public&sort=updated")
 
           repos = []
           for r in repos_raw:
-              # get collaborators for this repo
-              collabs_raw = get(f"https://api.github.com/repos/{org}/{r['name']}/collaborators?affiliation=all")
-              collabs = [{"login": c["login"], "role": c.get("role_name", "member")} for c in collabs_raw]
+              # safety net: never publish anything that is not explicitly public
+              if r.get("private") is not False:
+                  continue
 
               repos.append({
                   "name":         r["name"],
@@ -66,7 +66,6 @@ jobs:
                   "updated_at":   r["updated_at"],
                   "language":     r.get("language") or "",
                   "topics":       r.get("topics", []),
-                  "collaborators": collabs,
               })
 
           out = {"generated_at": __import__('datetime').datetime.utcnow().isoformat() + "Z", "repos": repos}

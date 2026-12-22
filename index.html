@@ -238,9 +238,6 @@
 
 <div class="toolbar">
   <input type="text" id="search" placeholder="Filter by name, description, topic…">
-  <button class="filter-btn active" data-vis="all">All</button>
-  <button class="filter-btn" data-vis="public">Public</button>
-  <button class="filter-btn" data-vis="private">Private</button>
   <select id="sort-select">
     <option value="updated_at">Sort: last updated</option>
     <option value="name">Sort: name</option>
@@ -258,11 +255,9 @@
       <tr>
         <th data-col="name">Repository</th>
         <th data-col="desc">Description</th>
-        <th data-col="vis">Visibility</th>
         <th data-col="forks">Forks</th>
         <th data-col="stars">Stars</th>
         <th data-col="updated_at">Last updated</th>
-        <th>Members with access</th>
       </tr>
     </thead>
     <tbody id="tbody"></tbody>
@@ -273,7 +268,6 @@
   let allRepos = [];
   let sortKey = 'updated_at';
   let sortDir = -1; // -1 = desc
-  let visFilter = 'all';
   let searchQ = '';
   let generatedAt = '';
 
@@ -310,8 +304,7 @@
     const q = searchQ.toLowerCase();
 
     let repos = allRepos.filter(r => {
-      if (visFilter === 'public'  && r.private)  return false;
-      if (visFilter === 'private' && !r.private) return false;
+      if (r.private !== false) return false;
       if (!q) return true;
       return r.name.toLowerCase().includes(q)
           || (r.description || '').toLowerCase().includes(q)
@@ -327,10 +320,8 @@
     });
 
     const total = allRepos.length;
-    const pub   = allRepos.filter(r => !r.private).length;
-    const priv  = allRepos.filter(r =>  r.private).length;
     document.getElementById('stats').textContent =
-      `${repos.length} of ${total} repos shown  ·  ${pub} public, ${priv} private  ·  updated ${generatedAt ? new Date(generatedAt).toLocaleString() : '—'}`;
+      `${repos.length} of ${total} public repos shown  ·  updated ${generatedAt ? new Date(generatedAt).toLocaleString() : '—'}`;
     document.getElementById('meta').innerHTML =
       `github.com/fattacciolilab<br>data refreshed nightly via GitHub Actions`;
 
@@ -340,23 +331,15 @@
     repos.forEach(r => {
       const tr = document.createElement('tr');
 
-      const collabHTML = (r.collaborators || []).map(c => {
-        const cls = (c.role === 'admin' || c.role === 'owner') ? 'collab-chip admin' : 'collab-chip';
-        const label = c.role === 'admin' || c.role === 'owner' ? `${c.login} ★` : c.login;
-        return `<span class="${cls}" title="${c.role}">${label}</span>`;
-      }).join('');
-
       tr.innerHTML = `
         <td class="name"><a href="${r.url}" target="_blank" rel="noopener">${r.name}</a>
           ${r.language ? `<br><span style="font-size:0.68rem;font-family:var(--mono);color:var(--muted)">${r.language}</span>` : ''}
           ${(r.topics||[]).map(t=>`<span style="display:inline-block;font-size:0.63rem;font-family:var(--mono);background:var(--tag-bg);padding:0.1rem 0.35rem;margin-top:0.2rem;margin-right:0.2rem">${t}</span>`).join('')}
         </td>
         <td class="desc">${r.description || '<span style="color:#aaa">—</span>'}</td>
-        <td><span class="badge ${r.private ? 'badge-priv' : 'badge-pub'}">${r.private ? 'private' : 'public'}</span></td>
         <td class="mono">${r.forks}</td>
         <td class="mono">${r.stars}</td>
         <td class="mono" title="${r.updated_at}">${fmt(r.updated_at)}</td>
-        <td><div class="collabs">${collabHTML || '<span style="color:#aaa;font-size:0.72rem">—</span>'}</div></td>
       `;
       tbody.appendChild(tr);
     });
@@ -366,15 +349,6 @@
   document.getElementById('search').addEventListener('input', e => {
     searchQ = e.target.value;
     render();
-  });
-
-  document.querySelectorAll('.filter-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      visFilter = btn.dataset.vis;
-      render();
-    });
   });
 
   document.getElementById('sort-select').addEventListener('change', e => {

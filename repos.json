@@ -10,41 +10,7 @@
       "stars": 0,
       "updated_at": "2026-11-12T11:27:48Z",
       "language": "HTML",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "algae-dielectrophoresis",
@@ -55,41 +21,7 @@
       "stars": 0,
       "updated_at": "2026-09-28T15:32:36Z",
       "language": "Python",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "Background-Removal-Plugin---ImageJ",
@@ -100,41 +32,7 @@
       "stars": 0,
       "updated_at": "2026-06-01T09:02:02Z",
       "language": "Java",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "phagocytosis-3D-measurements",
@@ -145,41 +43,7 @@
       "stars": 0,
       "updated_at": "2026-05-21T15:14:51Z",
       "language": "Python",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "maintain"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "lipid-droplets-characterization",
@@ -190,53 +54,7 @@
       "stars": 1,
       "updated_at": "2026-05-20T17:20:20Z",
       "language": "Java",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "iam-abdu11ah",
-          "role": "write"
-        },
-        {
-          "login": "00David",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "YahyaMudallal",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "klayout-microfluidic-components",
@@ -253,40 +71,6 @@
         "microfabrication",
         "microfluidics",
         "python"
-      ],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
       ]
     },
     {
@@ -298,131 +82,7 @@
       "stars": 0,
       "updated_at": "2026-05-14T17:28:27Z",
       "language": "",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "masks-library",
-      "description": "Microfluidic mask designs and fabrication resources for the Fattaccioli Lab \u2014 versioned layouts, physical mask tracking, and photolithography workflow documentation.",
-      "url": "https://github.com/FattaccioliLab/masks-library",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-05-13T13:47:28Z",
-      "language": "",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "lab-protocols",
-      "description": "Experimental protocols for the Fattaccioli Lab \u2014 microfluidics, emulsions, surface chemistry, cell biology (IPGG / ENS / Sorbonne)",
-      "url": "https://github.com/FattaccioliLab/lab-protocols",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-04-21T13:17:15Z",
-      "language": "R",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "Rheoflupy",
@@ -433,86 +93,7 @@
       "stars": 0,
       "updated_at": "2026-04-16T21:14:23Z",
       "language": "Jupyter Notebook",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "litwatch",
-      "description": "litwatch literature digest pipeline",
-      "url": "https://github.com/FattaccioliLab/litwatch",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-04-03T13:59:29Z",
-      "language": "Python",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "ids_uEye_camera",
@@ -523,41 +104,7 @@
       "stars": 0,
       "updated_at": "2026-04-03T10:28:03Z",
       "language": "Python",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "candidature-these",
@@ -568,180 +115,7 @@
       "stars": 0,
       "updated_at": "2026-03-23T15:22:14Z",
       "language": "HTML",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "MaskLayouts",
-      "description": "Masks layouts from the lab",
-      "url": "https://github.com/FattaccioliLab/MaskLayouts",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-03-02T01:34:45Z",
-      "language": "",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "highspeed-cameras-comparison",
-      "description": "High-speed camera alternatives to the Photron Mini UX100 \u2014 spec table and datasheets for microfluidics/microscopy use.",
-      "url": "https://github.com/FattaccioliLab/highspeed-cameras-comparison",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-02-27T05:52:39Z",
-      "language": "",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "latex-microscope",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/latex-microscope",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-02-26T13:22:28Z",
-      "language": "",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "Lars-Kool",
-          "role": "maintain"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "godec",
@@ -761,138 +135,6 @@
         "scipy",
         "sparse-decomposition",
         "video-analysis"
-      ],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "Protocols",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/Protocols",
-      "private": true,
-      "forks": 0,
-      "stars": 1,
-      "updated_at": "2026-02-26T08:13:55Z",
-      "language": "R",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
-    },
-    {
-      "name": "Codes",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/Codes",
-      "private": true,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-02-26T06:57:44Z",
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "clotildevie",
-          "role": "write"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "rakhmatosha",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
       ]
     },
     {
@@ -913,40 +155,6 @@
         "microfluidics",
         "mie-scattering",
         "soft-matter"
-      ],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
       ]
     },
     {
@@ -958,41 +166,7 @@
       "stars": 0,
       "updated_at": "2026-02-26T04:05:10Z",
       "language": "JavaScript",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "2019-PlantsOnChip",
@@ -1007,40 +181,6 @@
         "dxf",
         "microfluidics",
         "microscopy"
-      ],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
       ]
     },
     {
@@ -1052,41 +192,7 @@
       "stars": 0,
       "updated_at": "2025-10-01T13:46:29Z",
       "language": "",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "3DDroplets-Stress-Plugin--ImageJ",
@@ -1097,53 +203,7 @@
       "stars": 0,
       "updated_at": "2024-05-19T20:22:32Z",
       "language": "Jupyter Notebook",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "celine-yes",
-          "role": "maintain"
-        },
-        {
-          "login": "Azerall",
-          "role": "maintain"
-        },
-        {
-          "login": "DilyaraB",
-          "role": "maintain"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "2019-PhagocytosisQuantitation",
@@ -1154,41 +214,7 @@
       "stars": 0,
       "updated_at": "2022-10-18T09:57:19Z",
       "language": "Python",
-      "topics": [],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
-      ]
+      "topics": []
     },
     {
       "name": "2022-PhenotypingBCellsWithLipidDroplets",
@@ -1207,40 +233,6 @@
         "microfluidics",
         "phenotyping",
         "rstudio"
-      ],
-      "collaborators": [
-        {
-          "login": "lmontel",
-          "role": "write"
-        },
-        {
-          "login": "fattaccioli",
-          "role": "admin"
-        },
-        {
-          "login": "K-Sakai-INRA",
-          "role": "write"
-        },
-        {
-          "login": "Chaohe-HU",
-          "role": "write"
-        },
-        {
-          "login": "AlexCharg",
-          "role": "write"
-        },
-        {
-          "login": "HeloiseUhl",
-          "role": "write"
-        },
-        {
-          "login": "Estelle-Lu",
-          "role": "write"
-        },
-        {
-          "login": "sihemguelai",
-          "role": "write"
-        }
       ]
     }
   ]
