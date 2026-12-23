@@ -1,121 +1,18 @@
 {
-  "generated_at": "2026-12-22T21:53:18.741778Z",
+  "generated_at": "2026-12-23T09:21:14.828762Z",
   "repos": [
     {
-      "name": "fattacciolilab.github.io",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/fattacciolilab.github.io",
+      "name": "TrapTracker",
+      "description": "Micro-manager plugin to automatically track objects trapped in microfluidic traps, and release them.",
+      "url": "https://github.com/FattaccioliLab/TrapTracker",
       "private": false,
       "forks": 0,
       "stars": 0,
-      "updated_at": "2026-11-12T11:27:48Z",
-      "language": "HTML",
-      "topics": []
-    },
-    {
-      "name": "algae-dielectrophoresis",
-      "description": "Supporting code of Alexandre's paper",
-      "url": "https://github.com/FattaccioliLab/algae-dielectrophoresis",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-09-28T15:32:36Z",
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "name": "Background-Removal-Plugin---ImageJ",
-      "description": "Background-Removal plugin for ImageJ and ImageJ2 (Fiji)",
-      "url": "https://github.com/FattaccioliLab/Background-Removal-Plugin---ImageJ",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-06-01T09:02:02Z",
+      "updated_at": "2026-12-22T23:32:23Z",
       "language": "Java",
-      "topics": []
-    },
-    {
-      "name": "phagocytosis-3D-measurements",
-      "description": "Supporting code of H\u00e9loise's paper",
-      "url": "https://github.com/FattaccioliLab/phagocytosis-3D-measurements",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-05-21T15:14:51Z",
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "name": "lipid-droplets-characterization",
-      "description": "ImageJ / Fiji Plugin to Characterize the Surface Fluorescence and Size Distribution of Microparticles",
-      "url": "https://github.com/FattaccioliLab/lipid-droplets-characterization",
-      "private": false,
-      "forks": 0,
-      "stars": 1,
-      "updated_at": "2026-05-20T17:20:20Z",
-      "language": "Java",
-      "topics": []
-    },
-    {
-      "name": "klayout-microfluidic-components",
-      "description": "Library of reusable KLayout parametric components, generators, and Python macros for microfluidic, mask, and CAD layout design.",
-      "url": "https://github.com/FattaccioliLab/klayout-microfluidic-components",
-      "private": false,
-      "forks": 1,
-      "stars": 5,
-      "updated_at": "2026-05-16T18:05:42Z",
-      "language": "Python",
       "topics": [
-        "klayout",
-        "mask-design",
-        "microfabrication",
-        "microfluidics",
-        "python"
+        "design-and-instruments"
       ]
-    },
-    {
-      "name": "klayout-microfluidic-trapping-array",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/klayout-microfluidic-trapping-array",
-      "private": false,
-      "forks": 1,
-      "stars": 0,
-      "updated_at": "2026-05-14T17:28:27Z",
-      "language": "",
-      "topics": []
-    },
-    {
-      "name": "Rheoflupy",
-      "description": "Program to process Rheofluidic videos",
-      "url": "https://github.com/FattaccioliLab/Rheoflupy",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-04-16T21:14:23Z",
-      "language": "Jupyter Notebook",
-      "topics": []
-    },
-    {
-      "name": "ids_uEye_camera",
-      "description": "Lightweight PyQt6 acquisition software for IDS uEye USB3 cameras \u2014 live preview, hardware ROI, timelapse/burst, 16-bit TIFF output with embedded metadata.",
-      "url": "https://github.com/FattaccioliLab/ids_uEye_camera",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-04-03T10:28:03Z",
-      "language": "Python",
-      "topics": []
-    },
-    {
-      "name": "candidature-these",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/candidature-these",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2026-03-23T15:22:14Z",
-      "language": "HTML",
-      "topics": []
     },
     {
       "name": "godec",
@@ -124,17 +21,154 @@
       "private": false,
       "forks": 0,
       "stars": 0,
-      "updated_at": "2026-02-26T13:16:57Z",
+      "updated_at": "2026-12-22T22:38:03Z",
       "language": "Python",
       "topics": [
         "background-subtraction",
-        "image-processing",
-        "low-rank-decomposition",
-        "numpy",
-        "python",
-        "scipy",
-        "sparse-decomposition",
-        "video-analysis"
+        "image-analysis",
+        "image-processing"
+      ]
+    },
+    {
+      "name": ".github",
+      "description": "Organization profile of the Fattaccioli Lab.",
+      "url": "https://github.com/FattaccioliLab/.github",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:23:23Z",
+      "language": "",
+      "topics": [
+        "lab-admin"
+      ]
+    },
+    {
+      "name": "thesis-2026-algae-dielectrophoresis",
+      "description": "Supporting code of Alexandre Chargueraud's PhD thesis.",
+      "url": "https://github.com/FattaccioliLab/thesis-2026-algae-dielectrophoresis",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:20:00Z",
+      "language": "Python",
+      "topics": [
+        "paper-code"
+      ]
+    },
+    {
+      "name": "2022-PhenotypingBCellsWithLipidDroplets",
+      "description": "Data and analysis code for the B-cell / lipid-droplet pairing microfluidic phenotyping study (Pinon et al.).",
+      "url": "https://github.com/FattaccioliLab/2022-PhenotypingBCellsWithLipidDroplets",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:59Z",
+      "language": "R",
+      "topics": [
+        "bcell",
+        "dxf",
+        "imagej",
+        "imagej-macro",
+        "microfluidics",
+        "paper-code",
+        "phenotyping",
+        "rstudio"
+      ]
+    },
+    {
+      "name": "nacres-assistant",
+      "description": "Google Apps Script assigning NACRES purchasing codes to lab quotes, with Claude AI.",
+      "url": "https://github.com/FattaccioliLab/nacres-assistant",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:59Z",
+      "language": "JavaScript",
+      "topics": [
+        "lab-admin"
+      ]
+    },
+    {
+      "name": "klayout-microfluidic-trapping-array",
+      "description": "KLayout PCell library generating single-layer PDMS microfluidic hydrodynamic trap arrays (after Ruyssen et al.).",
+      "url": "https://github.com/FattaccioliLab/klayout-microfluidic-trapping-array",
+      "private": false,
+      "forks": 1,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:58Z",
+      "language": "",
+      "topics": [
+        "design-and-instruments"
+      ]
+    },
+    {
+      "name": "fattacciolilab.github.io",
+      "description": "Public index of the Fattaccioli Lab repositories (refreshed nightly).",
+      "url": "https://github.com/FattaccioliLab/fattacciolilab.github.io",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:57Z",
+      "language": "HTML",
+      "topics": [
+        "lab-admin"
+      ]
+    },
+    {
+      "name": "candidature-these",
+      "description": "",
+      "url": "https://github.com/FattaccioliLab/candidature-these",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:50Z",
+      "language": "HTML",
+      "topics": [
+        "lab-admin"
+      ]
+    },
+    {
+      "name": "klayout-microfluidic-components",
+      "description": "Library of reusable KLayout parametric components, generators, and Python macros for microfluidic, mask, and CAD layout design.",
+      "url": "https://github.com/FattaccioliLab/klayout-microfluidic-components",
+      "private": false,
+      "forks": 1,
+      "stars": 5,
+      "updated_at": "2026-12-22T22:19:41Z",
+      "language": "Python",
+      "topics": [
+        "design-and-instruments",
+        "klayout",
+        "mask-design",
+        "microfabrication",
+        "microfluidics",
+        "python"
+      ]
+    },
+    {
+      "name": "ids-ueye-camera",
+      "description": "Lightweight PyQt6 acquisition software for IDS uEye USB3 cameras \u2014 live preview, hardware ROI, timelapse/burst, 16-bit TIFF output with embedded metadata.",
+      "url": "https://github.com/FattaccioliLab/ids-ueye-camera",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:40Z",
+      "language": "Python",
+      "topics": [
+        "design-and-instruments"
+      ]
+    },
+    {
+      "name": "Rheoflupy",
+      "description": "Program to process Rheofluidic videos",
+      "url": "https://github.com/FattaccioliLab/Rheoflupy",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:38Z",
+      "language": "Jupyter Notebook",
+      "topics": [
+        "image-analysis"
       ]
     },
     {
@@ -144,7 +178,7 @@
       "private": false,
       "forks": 0,
       "stars": 0,
-      "updated_at": "2026-02-26T06:54:20Z",
+      "updated_at": "2026-12-22T22:19:37Z",
       "language": "Python",
       "topics": [
         "biophysics",
@@ -152,21 +186,63 @@
         "emulsion",
         "flow-cytometry",
         "fluorescence",
+        "image-analysis",
         "microfluidics",
         "mie-scattering",
         "soft-matter"
       ]
     },
     {
-      "name": "nacres-assistant",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/nacres-assistant",
+      "name": "imagej-lipid-droplets",
+      "description": "ImageJ / Fiji Plugin to Characterize the Surface Fluorescence and Size Distribution of Microparticles",
+      "url": "https://github.com/FattaccioliLab/imagej-lipid-droplets",
+      "private": false,
+      "forks": 0,
+      "stars": 1,
+      "updated_at": "2026-12-22T22:19:35Z",
+      "language": "Java",
+      "topics": [
+        "image-analysis"
+      ]
+    },
+    {
+      "name": "imagej-background-removal",
+      "description": "Background-Removal plugin for ImageJ and ImageJ2 (Fiji)",
+      "url": "https://github.com/FattaccioliLab/imagej-background-removal",
       "private": false,
       "forks": 0,
       "stars": 0,
-      "updated_at": "2026-02-26T04:05:10Z",
-      "language": "JavaScript",
-      "topics": []
+      "updated_at": "2026-12-22T22:19:33Z",
+      "language": "Java",
+      "topics": [
+        "image-analysis"
+      ]
+    },
+    {
+      "name": "imagej-droplet-stress-3d",
+      "description": "",
+      "url": "https://github.com/FattaccioliLab/imagej-droplet-stress-3d",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:32Z",
+      "language": "Jupyter Notebook",
+      "topics": [
+        "image-analysis"
+      ]
+    },
+    {
+      "name": "phagocytosis-3D-measurements",
+      "description": "Supporting code of H\u00e9loise's paper",
+      "url": "https://github.com/FattaccioliLab/phagocytosis-3D-measurements",
+      "private": false,
+      "forks": 0,
+      "stars": 0,
+      "updated_at": "2026-12-22T22:19:30Z",
+      "language": "Python",
+      "topics": [
+        "paper-code"
+      ]
     },
     {
       "name": "2019-PlantsOnChip",
@@ -175,35 +251,14 @@
       "private": false,
       "forks": 2,
       "stars": 1,
-      "updated_at": "2025-10-21T04:40:52Z",
+      "updated_at": "2026-12-22T22:19:27Z",
       "language": "MATLAB",
       "topics": [
         "dxf",
         "microfluidics",
-        "microscopy"
+        "microscopy",
+        "paper-code"
       ]
-    },
-    {
-      "name": "TrapTracker",
-      "description": "Micro-manager plugin to automatically track objects trapped in microfluidic traps, and release them.",
-      "url": "https://github.com/FattaccioliLab/TrapTracker",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2025-10-01T13:46:29Z",
-      "language": "",
-      "topics": []
-    },
-    {
-      "name": "3DDroplets-Stress-Plugin--ImageJ",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/3DDroplets-Stress-Plugin--ImageJ",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2024-05-19T20:22:32Z",
-      "language": "Jupyter Notebook",
-      "topics": []
     },
     {
       "name": "2019-PhagocytosisQuantitation",
@@ -212,27 +267,10 @@
       "private": false,
       "forks": 0,
       "stars": 0,
-      "updated_at": "2022-10-18T09:57:19Z",
+      "updated_at": "2026-12-22T22:19:26Z",
       "language": "Python",
-      "topics": []
-    },
-    {
-      "name": "2022-PhenotypingBCellsWithLipidDroplets",
-      "description": "",
-      "url": "https://github.com/FattaccioliLab/2022-PhenotypingBCellsWithLipidDroplets",
-      "private": false,
-      "forks": 0,
-      "stars": 0,
-      "updated_at": "2022-10-18T09:54:51Z",
-      "language": "R",
       "topics": [
-        "bcell",
-        "dxf",
-        "imagej",
-        "imagej-macro",
-        "microfluidics",
-        "phenotyping",
-        "rstudio"
+        "paper-code"
       ]
     }
   ]
